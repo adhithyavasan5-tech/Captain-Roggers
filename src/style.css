@@ -192,3 +192,101 @@ footer{border:0}
 .opening-sub,.body-copy,.video-cue p,.tribute-text,.scene-copy p{line-height:1.7}
 .teaser-title,.typewriter-line,.return-transition .return-typewriter,.signature{font-family:'Oswald',sans-serif}
 .opening h1 em,.scene-copy h2 em,.return-transition h2 em,.video-heading h2 em{font-style:normal}
+
+@media (min-width:701px) and (max-width:1024px) {
+  .topbar{padding:18px 5vw}
+  .opening-copy.scene-copy{left:7vw;top:24%;max-width:78vw}
+  .opening h1{font-size:clamp(88px,12vw,124px)}
+  .opening-sub{max-width:390px;font-size:11px}
+  .scene-copy h2{font-size:clamp(58px,8vw,88px)}
+  .after-copy,.avengers-copy,.civil-copy,.doomsday-copy{padding-right:7vw;padding-left:7vw}
+  .endgame-after-copy{padding-right:7vw;padding-left:7vw}
+  .video-heading{top:13svh;left:7vw;max-width:82vw}
+  .video-heading h2{font-size:clamp(52px,7vw,72px)}
+  .video-story,.video-scene .endgame-story{left:7vw;bottom:13svh;width:min(620px,78vw)}
+  .video-cue h3{font-size:clamp(28px,4vw,40px)}
+  .video-cue p{font-size:14px}
+  .sound-floating{right:calc(20px + env(safe-area-inset-right));bottom:calc(20px + env(safe-area-inset-bottom))}
+}
+
+@media (max-width:700px) {
+  .topbar{padding:calc(12px + env(safe-area-inset-top)) 5vw 12px}
+  .brand{gap:9px;min-height:44px}
+  .brand-mark{width:36px;height:36px}
+  .sound-btn,.sound-floating{width:46px;height:46px;min-width:46px;min-height:46px}
+  .opening{min-height:100svh;min-height:100dvh}
+  .opening .scene-bg{background-position:60% center}
+  .opening-copy.scene-copy{left:7vw;top:clamp(150px,25svh,205px);max-width:86vw}
+  .opening h1{font-size:clamp(70px,18vw,92px);line-height:.98}
+  .opening-sub{max-width:34ch;margin:22px 0 26px;font-size:11px;line-height:1.55}
+  .enter-btn{min-height:48px;gap:22px;padding:12px 14px}
+  .teaser-controls{left:5vw;right:5vw;bottom:calc(3svh + env(safe-area-inset-bottom));gap:10px}
+  .teaser-control{min-height:48px;padding:0 12px;font-size:10px}
+  .teaser-skip{gap:10px}
+  .after-copy,.avengers-copy,.civil-copy,.doomsday-copy{padding:15svh 7vw 12svh}
+  .scene-copy h2{font-size:clamp(48px,13vw,68px);line-height:1.02}
+  .body-copy{font-size:14px;line-height:1.7}
+  .signature{margin-top:24px}
+  .endgame-after-copy{padding:15svh 7vw 12svh}
+  .endgame-after-copy h2{font-size:clamp(52px,14vw,76px)}
+  .source-link{max-width:100%;font-size:11px;line-height:1.6}
+  .video-scene{height:100svh;height:100dvh;min-height:100dvh}
+  .video-scene .scene-video{width:100%;height:100%;max-height:100%;object-fit:contain}
+  .video-heading{top:13svh;left:7vw;max-width:86vw}
+  .video-heading h2{font-size:clamp(44px,12vw,58px);line-height:1}
+  .video-story,.video-scene .endgame-story{left:7vw;bottom:calc(10svh + env(safe-area-inset-bottom));width:86vw}
+  .video-cue{max-width:100%}
+  .video-cue h3{font-size:clamp(25px,7.5vw,34px);line-height:1.05}
+  .video-cue p{font-size:13px;line-height:1.55}
+  .return-scene{height:100svh;height:100dvh;min-height:100dvh}
+  .return-scene .return-video{object-fit:contain}
+  .tribute-section{min-height:100svh;min-height:100dvh}
+  .tribute-content{width:100%;padding:110px 7vw 190px}
+  .tribute-content h2{font-size:clamp(54px,14vw,78px)}
+  .tribute-text{font-size:14px;line-height:1.65}
+  .tribute-text strong{font-size:19px}
+  .social-links{gap:8px}
+  .social-link{width:52px;height:52px}
+  .social-link svg{width:26px;height:26px}
+  .tribute-section>.deploy-btn{right:7vw;bottom:calc(78px + env(safe-area-inset-bottom));min-height:48px;padding:10px 12px}
+  .floating-shield{right:5vw;top:13%}
+  footer{left:0;right:0;bottom:0;padding:10px 7vw calc(10px + env(safe-area-inset-bottom));gap:5px}
+  footer span{font-size:8px;line-height:1.45}
+  .sound-floating{right:calc(12px + env(safe-area-inset-right));bottom:calc(12px + env(safe-area-inset-bottom))}
+}
+
+@media (min-width:431px) and (max-width:600px) {
+  .opening h1{font-size:clamp(78px,17vw,96px)}
+  .scene-copy h2{font-size:clamp(56px,12.5vw,72px)}
+  .video-heading h2{font-size:clamp(48px,11vw,62px)}
+}
+
+@media (min-width:375px) and (max-width:430px) {
+  .opening-copy.scene-copy{top:clamp(155px,26svh,205px)}
+  .opening h1{font-size:clamp(74px,18vw,82px)}
+  .video-story,.video-scene .endgame-story{bottom:calc(11svh + env(safe-area-inset-bottom))}
+}
+
+@media (max-width:374px) {
+  .topbar{padding-right:4vw;padding-left:4vw}
+  .opening-copy.scene-copy{left:6vw;top:clamp(142px,24svh,178px);max-width:88vw}
+  .opening h1{font-size:clamp(64px,20vw,74px)}
+  .opening-sub{max-width:31ch;font-size:10px}
+  .enter-btn{gap:16px;padding-right:11px;padding-left:11px;font-size:8px}
+  .teaser-controls{left:4vw;right:4vw;gap:7px}
+  .teaser-control{padding:0 9px;font-size:9px}
+  .scene-copy h2{font-size:clamp(46px,13.5vw,52px)}
+  .body-copy{font-size:13px}
+  .video-heading{top:12svh}
+  .video-heading h2{font-size:clamp(40px,12vw,46px)}
+  .video-story,.video-scene .endgame-story{left:6vw;width:88vw;bottom:calc(8svh + env(safe-area-inset-bottom))}
+  .video-cue h3{font-size:25px}
+  .video-cue p{font-size:12px;line-height:1.5}
+  .tribute-content{padding-right:6vw;padding-left:6vw}
+  .tribute-content h2{font-size:clamp(50px,14vw,56px)}
+  .tribute-section>.deploy-btn{right:6vw;font-size:9px}
+}
+
+@media (prefers-reduced-motion:reduce) and (max-width:1024px) {
+  .video-cue{transition:none}
+}

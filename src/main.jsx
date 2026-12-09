@@ -137,12 +137,25 @@ function App() {
     const video = returnVideo.current;
     if (!video) return;
     let started = false;
+    const mobilePlayback = window.matchMedia('(max-width: 1024px), (pointer: coarse)').matches;
     const observer = new IntersectionObserver(([entry]) => {
       if (!entry.isIntersecting || started) return;
       started = true;
       setActiveVideo('return');
       if (audioRef.current) {
         gsap.to(audioRef.current, { volume: 0, duration: 0.18, overwrite: true, onComplete: () => audioRef.current?.pause() });
+      }
+      if (mobilePlayback) {
+        video.muted = !audioMode.current;
+        video.volume = audioMode.current ? 0.72 : 0;
+        video.play().catch(() => {
+          video.muted = true;
+          video.volume = 0;
+          video.play().catch(() => {});
+          if (audioMode.current) setSoundEnabled(false);
+        });
+        observer.disconnect();
+        return;
       }
       video.muted = false;
       video.volume = 0.72;
@@ -161,11 +174,14 @@ function App() {
 
   useEffect(() => {
     if (reduceMotion) return;
-    const lenis = new Lenis({ duration: 1.25, smoothWheel: true, wheelMultiplier: 0.85, touchMultiplier: 1.15 });
+    const useNativeScroll = window.matchMedia('(max-width: 1024px), (pointer: coarse)').matches;
+    const lenis = useNativeScroll ? null : new Lenis({ duration: 1.25, smoothWheel: true, wheelMultiplier: 0.85, touchMultiplier: 1.15 });
     let raf;
     const tick = (time) => { lenis.raf(time); raf = requestAnimationFrame(tick); };
-    raf = requestAnimationFrame(tick);
-    lenis.on('scroll', ScrollTrigger.update);
+    if (lenis) {
+      raf = requestAnimationFrame(tick);
+      lenis.on('scroll', ScrollTrigger.update);
+    }
     gsap.ticker.lagSmoothing(0);
     const ctx = gsap.context(() => {
       gsap.utils.toArray('.cinema-section').forEach((section) => {
@@ -177,7 +193,7 @@ function App() {
       gsap.to('.chapter-progress span', { scaleX: 1, ease: 'none', scrollTrigger: { trigger: document.body, start: 'top top', end: 'bottom bottom', scrub: true } });
       gsap.to('.floating-shield', { y: -18, rotate: 7, ease: 'sine.inOut', repeat: -1, yoyo: true, duration: 3.2 });
     });
-    return () => { ctx.revert(); cancelAnimationFrame(raf); lenis.destroy(); };
+    return () => { ctx.revert(); cancelAnimationFrame(raf); lenis?.destroy(); };
   }, []);
 
   useEffect(() => {
@@ -244,6 +260,7 @@ function App() {
         const playAtPosition = () => {
           if (disposed || !audioMode.current) return;
           if (Math.abs(audio.currentTime - desiredAudioTime) > 0.15) audio.currentTime = Math.max(0, Math.min(video.duration, desiredAudioTime));
+          audio.playbackRate = 1;
           audio.volume = 0;
           audio.play().then(() => gsap.to(audio, { volume: 0.72, duration: 0.22, overwrite: true })).catch(() => {});
         };
@@ -257,6 +274,8 @@ function App() {
       const enterScene = (self) => {
         setActiveVideo(kind);
         audioDirection = 0;
+        previousProgress = self.progress;
+        previousStamp = performance.now();
         video.pause();
         video.muted = true;
         if (kind === 'endgame' && audio) { audio.pause(); audio.volume = 0; }
@@ -312,7 +331,7 @@ function App() {
               } else if (previousStamp && now - previousStamp > 80) {
                 const timelineRate = ((progress - previousProgress) * video.duration) / ((now - previousStamp) / 1000);
                 audio.playbackRate = Math.max(0.65, Math.min(1.65, timelineRate));
-                if (Math.abs(audio.currentTime - targetTime) > 1.1) {
+                if (Math.abs(audio.currentTime - targetTime) > 0.25) {
                   audio.volume = 0;
                   audio.currentTime = targetTime;
                   gsap.to(audio, { volume: 0.72, duration: 0.18, overwrite: true });
@@ -322,8 +341,10 @@ function App() {
               previousStamp = now;
               window.clearTimeout(idleTimer);
               idleTimer = window.setTimeout(() => {
+                if (Math.abs(audio.currentTime - desiredAudioTime) > 0.12) audio.currentTime = desiredAudioTime;
+                audio.playbackRate = 1;
                 gsap.to(audio, { volume: 0, duration: 0.18, overwrite: true, onComplete: () => audio.pause() });
-              }, 700);
+              }, 160);
             }
           });
         showCue(0);
@@ -360,6 +381,9 @@ function App() {
     requestAnimationFrame(() => setShieldLaunched(true));
     shieldTimer.current = window.setTimeout(() => setShieldLaunched(false), 1700);
   };
+  const enterLegacy = () => {
+    document.querySelector('#serum')?.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' });
+  };
 
   return <>
     <audio className="audio-controller" ref={audioRef} preload="none" aria-hidden="true" />
@@ -373,7 +397,7 @@ function App() {
 
     <section className="opening cinema-section" id="opening">
       <Backdrop src="young-steve.webp" className="opening-bg"/><div className="opening-shade" />
-      <div className="opening-copy scene-copy"><h1>Steve<br/><em>Rogers</em></h1><p className="opening-sub">Brooklyn taught him to stand up before the world knew his name</p><button className="enter-btn" onClick={enableSound}><span>Enter the legacy</span><b>↓</b></button></div>
+      <div className="opening-copy scene-copy"><h1>Steve<br/><em>Rogers</em></h1><p className="opening-sub">Brooklyn taught him to stand up before the world knew his name</p><button className="enter-btn" onClick={enterLegacy}><span>Enter the legacy</span><b>↓</b></button></div>
       
     </section>
 
