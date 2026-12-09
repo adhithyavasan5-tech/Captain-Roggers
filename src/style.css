@@ -1,0 +1,194 @@
+:root{font-family:'Inter',sans-serif;color:#f5f7fb;background:#05080e;font-synthesis:none;text-rendering:optimizeLegibility;font-smooth:always;--blue:#79b9f5;--ice:#dcecff;--muted:#a9b4c3}*{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;overflow-x:hidden;background:#05080e}button,a{-webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}button{font:inherit}.chapter-progress{position:fixed;z-index:100;left:0;top:0;width:100%;height:2px;background:#ffffff12}.chapter-progress span{display:block;width:100%;height:100%;background:linear-gradient(90deg,#7dbdf6,#fff);transform:scaleX(0);transform-origin:left}.topbar{position:fixed;z-index:90;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:22px 4.5vw;color:#fff;background:linear-gradient(180deg,#03070dcc,transparent);pointer-events:none}.topbar>*{pointer-events:auto}.brand{display:flex;gap:12px;align-items:center;font:700 11px 'Oswald',sans-serif;letter-spacing:.19em}.brand-mark{display:grid;place-items:center;width:32px;height:32px;border:1px solid #ffffff8c;border-radius:50%;font:800 19px 'Oswald';color:#fff}.brand small{display:block;margin-top:3px;color:#aab5c3;font:500 8px 'Inter';letter-spacing:.22em}.top-actions{display:flex;align-items:center;gap:12px}.sound-state{font-size:9px;letter-spacing:.2em;color:#d5e1ef}.sound-btn,.sound-floating{width:38px;height:38px;border:1px solid #ffffff70;border-radius:50%;background:#08101b88;color:#fff;cursor:pointer}.cinema-section{position:relative;min-height:100svh;overflow:hidden;isolation:isolate;background:#070b12}.scene-bg,.scene-video,.opening-shade,.video-shade,.image-vignette{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.scene-bg,.scene-video{z-index:-2}.image-bg{background-size:cover;background-position:center}.opening{min-height:100svh}.opening .scene-bg{background-position:center 38%}.opening-shade{z-index:-1;background:linear-gradient(90deg,#05080ee8 0%,#05080e8c 42%,#05080e0a 80%),linear-gradient(0deg,#05080e 0%,transparent 30%,#05080e38 100%)}.opening-copy{position:absolute;left:10vw;top:25%;max-width:750px}.eyebrow{font-size:10px;letter-spacing:.32em;font-weight:700;color:#b6cbe2;margin:0 0 22px}.opening h1,.scene-copy h2,.return-transition h2{font:800 clamp(76px,12vw,174px)/.78 'Oswald',sans-serif;letter-spacing:normal;margin:0;text-transform:uppercase}.opening h1 em,.scene-copy h2 em,.return-transition h2 em{font-style:normal;color:var(--blue)}.opening-sub{margin:32px 0 38px;font:600 12px 'Oswald';letter-spacing:.38em;color:#e4eaf2}.enter-btn{display:flex;align-items:center;gap:32px;padding:14px 18px;border:1px solid #d7e8fa80;background:#07111d88;color:#fff;font-size:9px;letter-spacing:.22em;cursor:pointer;transition:.3s}.enter-btn:hover{background:#dcecff;color:#07111d}.enter-btn b{font-size:18px}.vertical-note{position:absolute;right:4.5vw;top:50%;writing-mode:vertical-rl;font-size:9px;letter-spacing:.3em;color:#d2ddeb}.scroll-cue{position:absolute;bottom:34px;left:10vw;display:flex;align-items:center;gap:12px;font-size:9px;letter-spacing:.25em;color:#c5d1df}.scroll-cue span{width:38px;height:1px;background:#dcecff}.serum-section,.endgame-section{min-height:125svh;display:flex;align-items:center}.scene-video{z-index:-2;object-position:center}.video-shade{z-index:-1;background:linear-gradient(90deg,#04070de8 0%,#04070d88 44%,#04070d10 100%),linear-gradient(0deg,#05080e 0%,transparent 25%,#05080e30 100%)}.scene-copy{position:relative;z-index:2}.serum-copy{margin-left:10vw;max-width:680px;padding:160px 0 130px}.scene-copy h2{font-size:clamp(66px,9.5vw,138px);line-height:.82}.serum-copy h2 em{font-size:.75em}.serum-line{margin:38px 0 32px;font-size:clamp(15px,1.7vw,22px);line-height:1.6;color:#d2dce9}.serum-line strong{color:#fff}.serum-dual{display:flex;flex-wrap:wrap;gap:18px 30px;border-top:1px solid #ffffff4a;padding-top:18px;font:600 11px 'Oswald';letter-spacing:.22em;color:#c5d4e4}.serum-dual b{color:#fff}.video-tag{position:absolute;right:5vw;bottom:36px;font-size:9px;letter-spacing:.28em;color:#e4edf8}.after-serum{min-height:110svh}.after-serum .scene-bg{background-position:center 42%}.image-vignette{z-index:-1;background:linear-gradient(90deg,#05080ee8 0%,#05080e96 46%,#05080e05 100%),linear-gradient(0deg,#05080e 0%,transparent 38%,#05080e2b 100%)}.after-copy{padding:18vh 10vw;max-width:780px}.after-copy h2{font-size:clamp(60px,8vw,118px)}.body-copy{max-width:560px;margin:30px 0 0;color:#d1d9e3;font-size:clamp(14px,1.2vw,17px);line-height:1.9}.avengers-section{min-height:115svh}.avengers-section .scene-bg{background-position:center 45%}.image-vignette.heavy{background:linear-gradient(90deg,#05080ef0 0%,#05080eaa 44%,#05080e0c 100%),linear-gradient(0deg,#05080e 0%,transparent 34%,#05080e30 100%)}.avengers-copy{padding:20vh 10vw;max-width:800px}.avengers-copy h2{font-size:clamp(64px,9vw,132px)}.signature{margin-top:36px;color:#d9e9fb;font:700 17px 'Oswald';letter-spacing:.34em}.civil-section{min-height:115svh}.civil-section .scene-bg{background-position:center 52%}.civil-copy{padding:19vh 10vw;max-width:780px}.civil-copy h2{font-size:clamp(65px,9vw,132px)}.civil-statement{display:flex;flex-direction:column;gap:3px;margin-top:36px;padding-left:16px;border-left:2px solid #8fc7ff;font:500 10px 'Oswald';letter-spacing:.28em;color:#b8c9dc}.civil-statement strong{font-size:18px;color:#fff}.endgame-section{min-height:125svh}.endgame-shade{background:linear-gradient(90deg,#03060ce8 0%,#03060c9c 45%,#03060c0a 100%),linear-gradient(0deg,#05080e 0%,transparent 35%,#05080e33 100%)}.endgame-copy{margin-left:10vw;padding:18vh 0;max-width:660px}.endgame-copy h2{font-size:clamp(82px,11vw,158px)}.hammer-word{margin-top:35px;font:800 clamp(22px,3vw,38px) 'Oswald';letter-spacing:.2em;color:#fff}.endgame-after{min-height:100svh;display:flex;align-items:center;background:radial-gradient(ellipse at 70% 40%,#1b2d43 0%,#0b1422 36%,#05080e 75%)}.endgame-after-backdrop{position:absolute;inset:0;background:linear-gradient(90deg,#05080ef2 0%,#05080e99 65%,#05080e66),radial-gradient(circle at 80% 35%,#7dbdf633,transparent 30%)}.endgame-after-copy{padding:18vh 10vw;max-width:780px}.endgame-after-copy h2{font-size:clamp(70px,10vw,140px)}.missing-media-note{margin-top:32px;padding:12px 16px;border:1px dashed #8cb9e466;color:#9fb5cd;font-size:9px;letter-spacing:.2em;width:max-content;max-width:100%}.return-transition{position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;overflow:hidden;background:radial-gradient(ellipse at center,#182a42 0%,#0b1422 35%,#03060b 78%);padding:100px 20px}.transition-stars{position:absolute;inset:0;opacity:.35;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:58px 58px;mask-image:linear-gradient(transparent,#000,transparent)}.return-transition .eyebrow,.return-transition h2,.return-title,.return-date,.return-rule{position:relative}.return-transition h2{font-size:clamp(58px,10vw,138px);line-height:.9}.return-transition h2 em{color:#fff}.return-rule{width:1px;height:80px;background:linear-gradient(transparent,#dcecff,transparent);margin:28px 0}.return-title{font:700 clamp(17px,2.3vw,28px) 'Oswald';letter-spacing:.34em;margin:0;color:#dcecff}.return-date{margin-top:22px;font-size:9px;letter-spacing:.3em;color:#94a9c1}.doomsday-section{min-height:110svh;background:radial-gradient(ellipse at 72% 30%,#314b37 0%,#111d1a 35%,#05080e 75%)}.doomsday-bg{background-image:linear-gradient(90deg,#05080ef0 0%,#05080ea8 55%,#05080e40 100%),url('/media/doomsday-steve.jpg');background-position:center;background-size:cover}.doomsday-copy{padding:21vh 10vw;max-width:800px}.doomsday-copy h2{font-size:clamp(70px,10vw,142px)}.source-link{display:inline-block;margin-top:30px;padding-bottom:7px;border-bottom:1px solid #a8c8e8;color:#d7eaff;font-size:10px;letter-spacing:.18em}.asset-hint{max-width:500px;margin-top:18px;color:#91a0b2;font-size:10px;line-height:1.6}.asset-hint code{color:#d5e7fa}.tribute-section{min-height:120svh;background:#070b12;display:flex;align-items:center;overflow:hidden}.tribute-backdrop{position:absolute;inset:0;background:linear-gradient(90deg,#05080ef5 0%,#05080ed9 48%,#05080e9c 100%),radial-gradient(circle at 80% 40%,#1e3d61,#070b12 55%)}.tribute-grain{position:absolute;inset:0;opacity:.09;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}.tribute-content{width:min(760px,80vw);padding:150px 0 140px 10vw}.tribute-content h2{font-size:clamp(70px,9vw,130px)}.tribute-text{max-width:600px;margin-top:28px;color:#cbd5e1;font-size:14px;line-height:1.85}.tribute-text strong{display:block;margin-top:24px;color:#fff;font:700 20px 'Oswald';letter-spacing:.2em}.byline{margin-top:26px;color:#8fa5bc;font-size:9px;letter-spacing:.24em}.social-links{display:flex;flex-wrap:wrap;gap:12px 25px;margin-top:25px}.social-links a{font-size:9px;letter-spacing:.2em;color:#e2edf8;border-bottom:1px solid #8eb5da;padding-bottom:7px}.deploy-btn{display:flex;align-items:center;gap:18px;margin-top:36px;padding:12px 17px;background:#e5effa;color:#07101b;border:0;font:700 10px 'Oswald';letter-spacing:.2em;cursor:pointer;transition:.3s}.deploy-btn:hover{transform:translateY(-4px);box-shadow:0 12px 35px #6ba8e64a}.shield-svg{width:170px;height:170px;filter:drop-shadow(0 12px 30px #0009)}.shield-svg.small{width:28px;height:28px}.floating-shield{position:absolute;right:11vw;top:35%;z-index:2}.floating-shield.launched{animation:shieldThrow 1.5s cubic-bezier(.2,.8,.2,1) forwards}@keyframes shieldThrow{0%{transform:translate(0,0) rotate(0) scale(1)}45%{transform:translate(-40vw,-12vh) rotate(540deg) scale(.9)}100%{transform:translate(-110vw,25vh) rotate(1080deg) scale(.4);opacity:0}}footer{position:absolute;bottom:0;left:0;right:0;display:flex;justify-content:space-between;gap:20px;padding:22px 4.5vw;color:#8da0b6;font:600 9px 'Oswald';letter-spacing:.18em;border-top:1px solid #ffffff16}footer span{font:400 8px 'Inter';letter-spacing:.12em}.sound-floating{position:fixed;right:24px;bottom:24px;z-index:95;background:#07111dbb;backdrop-filter:blur(12px)}
+@media(max-width:700px){.topbar{padding:15px 5vw}.sound-state{display:none}.opening .scene-bg{background-position:57% center}.opening-shade{background:linear-gradient(90deg,#05080edc 0%,#05080e70 75%,#05080e30),linear-gradient(0deg,#05080e 0%,transparent 50%)}.opening-copy{left:7vw;top:29%;max-width:88vw}.opening h1{font-size:clamp(76px,21vw,128px)}.opening-sub{font-size:10px;letter-spacing:.23em}.scroll-cue{left:7vw}.vertical-note{right:5vw}.serum-section,.endgame-section{min-height:110svh}.scene-video{object-position:56% center}.video-shade{background:linear-gradient(90deg,#04070de8 0%,#04070d8c 75%,#04070d45 100%),linear-gradient(0deg,#05080e 0%,transparent 40%)}.serum-copy,.endgame-copy{margin:0;padding:23vh 7vw 15vh}.scene-copy h2{font-size:clamp(62px,16vw,100px)}.serum-line{font-size:15px}.serum-dual{font-size:10px;gap:12px 18px}.after-serum .scene-bg,.avengers-section .scene-bg,.civil-section .scene-bg{background-position:60% center}.image-vignette,.image-vignette.heavy{background:linear-gradient(90deg,#05080eeb 0%,#05080e9c 72%,#05080e40 100%),linear-gradient(0deg,#05080e 0%,transparent 48%)}.after-copy,.avengers-copy,.civil-copy,.doomsday-copy{padding:22vh 7vw 14vh}.body-copy{font-size:14px;line-height:1.8}.signature{font-size:14px}.civil-statement strong{font-size:16px}.endgame-after-copy{padding:20vh 7vw}.return-transition{min-height:85svh}.return-transition h2{font-size:clamp(56px,15vw,90px)}.return-title{font-size:16px;letter-spacing:.2em}.doomsday-bg{background-position:58% center}.tribute-content{width:100%;padding:130px 7vw 150px}.tribute-content h2{font-size:clamp(65px,16vw,100px)}.tribute-text{font-size:13px}.floating-shield{right:7vw;top:12%;opacity:.65}.floating-shield .shield-svg{width:90px;height:90px}footer{flex-direction:column;gap:8px;padding:14px 7vw}footer span{font-size:7px}.sound-floating{right:15px;bottom:15px}.missing-media-note{font-size:8px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Cinematic chapter upgrade */
+.teaser-screen{position:fixed;inset:0;z-index:110;display:grid;place-items:center;padding:28px;background:#000;overflow:hidden;transition:opacity 1.1s ease,visibility 1.1s ease}
+.teaser-screen--done{opacity:0;visibility:hidden;pointer-events:none}
+.teaser-video,.teaser-video-shade{position:absolute;inset:0;width:100%;height:100%;}
+.teaser-video{z-index:0;object-fit:cover;object-position:center center}
+.teaser-video-shade{z-index:1;background:linear-gradient(90deg,#03060bc9,#03060b40 65%,#03060b70),linear-gradient(0deg,#03060baa,transparent 40%,#03060b55)}
+.teaser-title{position:relative;z-index:2;max-width:min(1050px,86vw);margin:0;padding:0 12px;color:#fff;font:600 clamp(28px,2.7vw,38px)/1.35 'Oswald',sans-serif;letter-spacing:.02em;text-align:center;text-wrap:balance;text-shadow:0 2px 18px #000b}
+.teaser-title-cursor{display:inline-block;width:2px;height:1em;margin-left:7px;background:#e5effa;vertical-align:-.12em;animation:caret-blink .75s step-end infinite}
+.typewriter-line{max-width:min(960px,84vw);margin:0;color:#f3f3f0;font:500 clamp(20px,3.1vw,42px)/1.4 'Oswald',sans-serif;letter-spacing:.045em;text-align:center}
+.typewriter-cursor{display:inline-block;width:1px;height:1em;vertical-align:-.12em;margin-left:5px;background:#c6d4e2;animation:caret-blink .75s step-end infinite}
+.teaser-controls{position:absolute;z-index:3;left:7vw;right:7vw;bottom:6vh;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.teaser-control{min-height:48px;padding:0 18px;border:1px solid #e0e9f177;background:#080d14a6;color:#f5f7fb;font:600 12px 'Inter',sans-serif;letter-spacing:.11em;cursor:pointer;backdrop-filter:blur(8px);transition:background .2s ease,color .2s ease,border-color .2s ease}
+.teaser-control:hover{background:#e5effa;color:#07101b;border-color:#e5effa}
+.teaser-skip{display:flex;align-items:center;gap:18px}
+.teaser-skip span{font-size:16px}
+@keyframes caret-blink{50%{opacity:0}}
+.topbar{transition:opacity .5s ease}
+.opening-bg{background-position:center 38%}
+.opening-copy.scene-copy{position:absolute;left:10vw;top:25%;padding:0;max-width:750px}
+.scene-copy h2{max-width:100%;text-wrap:balance}
+.serum-section,.endgame-section{min-height:165svh;align-items:flex-start}
+.scene-video{z-index:0;object-position:center;pointer-events:none}
+.serum-section .video-shade,.endgame-section .video-shade{z-index:1}
+.video-grain{position:absolute;z-index:1;inset:0;pointer-events:none;opacity:.08;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E")}
+.serum-copy{position:relative;z-index:2;margin-left:10vw;padding:17vh 0 15vh;max-width:690px}
+.serum-copy h2{font-size:clamp(66px,8vw,116px)}
+.serum-copy-block{margin-top:34px;border-left:1px solid #a7c9ee;padding:0 0 0 20px;max-width:580px}
+.serum-copy-block h3{margin:9px 0 8px;font:700 clamp(22px,3vw,37px)/1 'Oswald',sans-serif;letter-spacing:.08em;color:#fff}
+.serum-copy-block p,.endgame-beats p{margin:0;color:#d1d9e3;font-size:clamp(13px,1.05vw,15px);line-height:1.8}
+.beat-label,.endgame-beats b{font:700 9px 'Inter',sans-serif;letter-spacing:.24em;color:#a9c9ea}
+.audio-note{max-width:520px;margin:25px 0 0;color:#d4deea9e;font-size:10px;line-height:1.7;letter-spacing:.025em}
+.after-copy,.avengers-copy{padding:18vh 10vw;max-width:800px}
+.after-copy .body-copy+.body-copy,.avengers-copy .body-copy+.body-copy{margin-top:15px}
+.civil-section{min-height:170svh}
+.civil-copy{padding:16vh 10vw 13vh;max-width:900px}
+.civil-part{margin-top:24px;max-width:700px;padding:0 0 0 18px;border-left:1px solid #93c4f3a8}
+.civil-part span{font:700 9px 'Inter',sans-serif;letter-spacing:.2em;color:#a8c9e8}
+.civil-part p{margin:7px 0 0;color:#d1d9e3;font-size:clamp(13px,1.02vw,15px);line-height:1.75}
+.endgame-copy{position:relative;z-index:2;margin-left:10vw;padding:15vh 0 14vh;max-width:700px}
+.endgame-beats{display:grid;gap:14px;margin-top:28px}
+.endgame-beats p{padding-left:14px;border-left:1px solid #8ab8e1}
+.endgame-beats b{display:block;margin-bottom:3px}
+.endgame-after{background:#05080e}
+.endgame-after-backdrop{background:linear-gradient(90deg,#05080ef2 0%,#05080e99 58%,#05080e48 100%),url('/media/endcap.jpeg') center/cover no-repeat,radial-gradient(circle at 80% 35%,#7dbdf633,transparent 30%)}
+.endgame-after-copy{max-width:780px}
+.missing-media-note code{color:#d5e7fa;font-family:inherit}
+.return-transition{min-height:100svh;background:#000}
+.return-transition::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,#171717 0%,#000 62%);opacity:.5}
+.return-transition .return-typewriter{position:relative;z-index:1;width:auto;max-width:90vw;margin-inline:auto;overflow:visible;white-space:normal;font-size:clamp(19px,3vw,40px);letter-spacing:.045em;opacity:0}
+.return-transition.is-visible .return-typewriter{animation:teaser-fade-in 1s ease .4s forwards}
+.social-unavailable{font-size:9px;letter-spacing:.16em;color:#91a0b2}
+.tribute-missing-note{margin-top:18px}
+.doomsday-bg{background-position:center center;background-image:linear-gradient(90deg,#05080ee8 0%,#05080e8a 50%,#05080e12 100%),url('/media/Doomcap.jpeg')!important}
+.doomsday-copy{max-width:800px}
+.tribute-backdrop{background-image:linear-gradient(90deg,#05080ef5 0%,#05080ed9 48%,#05080e9c 100%),radial-gradient(circle at 80% 40%,#1e3d61,#070b12 55%)}
+.tribute-content{width:min(820px,82vw)}
+.tribute-backdrop{background-image:linear-gradient(90deg,#05080ef0 0%,#05080eb8 44%,#05080e35 100%),url('/media/final.jpeg');background-position:center;background-size:cover}
+.social-links{display:flex;align-items:center;gap:10px;margin-top:20px}
+.social-link{display:grid;width:48px;height:48px;place-items:center;border:1px solid #dcecff70;border-radius:50%;color:#edf6ff;background:#07111d99;transition:background .2s ease,color .2s ease,border-color .2s ease,transform .2s ease}
+.social-link svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.social-link svg .icon-fill{fill:currentColor;stroke:none}
+.social-link:hover,.social-link:focus-visible{background:#e5effa;color:#07101b;border-color:#e5effa;transform:translateY(-2px)}
+.social-link:focus-visible{outline:2px solid #e5effa;outline-offset:3px}
+.social-link:active{transform:scale(.96)}
+.tribute-text{font-size:clamp(16px,1.25vw,18px);line-height:1.85}
+.tribute-text strong{font-size:23px}
+.tribute-content .byline{font-size:11px}
+.social-links{gap:10px}
+.social-link{width:62px;height:62px}
+.social-link svg{width:31px;height:31px}
+.tribute-section>.deploy-btn{position:absolute;right:8vw;bottom:86px;z-index:4;margin:0;padding:14px 18px;font-size:12px;gap:14px}
+.tribute-section footer{align-items:center;line-height:1.6}
+@media(max-width:700px){
+  .tribute-text{font-size:15px}
+  .tribute-text strong{font-size:20px}
+  .social-link{width:56px;height:56px}
+  .social-link svg{width:28px;height:28px}
+  .tribute-section>.deploy-btn{right:7vw;bottom:88px;padding:12px 14px;font-size:10px}
+  .tribute-section footer{padding:14px 7vw 18px}
+  .tribute-section footer span{font-size:8px}
+}
+
+.return-scene{position:relative;height:100svh;min-height:100svh;overflow:hidden;background:#03060b}
+.return-scene .return-video{position:absolute;inset:0;z-index:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center center;border:0;margin:0}
+.return-video-shade{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(0deg,#03060b70 0%,transparent 28%,#03060b28 100%)}
+@media(max-width:700px){.return-scene{height:100svh;min-height:100svh}}
+.floating-shield.launched{animation:shieldThrow 1.55s cubic-bezier(.2,.8,.2,1) forwards}
+.shield-flight{position:fixed;z-index:105;top:calc(50% - 85px);right:-190px;pointer-events:none;animation:shieldFlight 1.65s cubic-bezier(.16,.78,.25,1) forwards}
+.shield-flight::after{content:"";position:absolute;inset:-22px;border:2px solid #d8ebff;border-radius:50%;opacity:0;transform:scale(.35);animation:shieldImpact .75s ease-out 1.08s both}
+.shield-flight .shield-svg{width:170px;height:170px}
+@keyframes shieldFlight{0%{transform:translateX(0) rotate(0) scale(.82)}62%{transform:translateX(-65vw) rotate(660deg) scale(1.1)}82%{transform:translateX(-73vw) rotate(790deg) scale(.86)}92%{transform:translateX(-70vw) rotate(800deg) scale(.9)}100%{transform:translateX(-70vw) rotate(800deg) scale(.9);opacity:.98}}
+@keyframes shieldImpact{0%{opacity:.85;transform:scale(.35)}100%{opacity:0;transform:scale(1.55)}}
+@media(max-width:700px){
+  .teaser-controls{left:6vw;right:6vw;bottom:4vh}
+  .teaser-title{max-width:88vw;font-size:clamp(24px,7vw,32px);line-height:1.3;letter-spacing:.015em}
+  .teaser-control{min-height:46px;padding:0 13px;font-size:11px;letter-spacing:.09em}
+  .opening-copy.scene-copy{left:7vw;top:29%;max-width:88vw}
+  .serum-section,.endgame-section{min-height:160svh}
+  .serum-copy,.endgame-copy{margin:0;padding:18vh 7vw 14vh}
+  .serum-copy-block{margin-top:26px;padding-left:14px}
+  .civil-section{min-height:200svh}
+  .civil-copy{padding:16vh 7vw 14vh}
+  .civil-part{margin-top:18px;padding-left:12px}
+  .endgame-after-backdrop{background-position:60% center}
+  .return-transition .return-typewriter{font-size:clamp(20px,6vw,32px)}
+  .tribute-content{width:100%}
+  .shield-flight{top:calc(50% - 45px);right:-100px}
+  .shield-flight .shield-svg{width:90px;height:90px}
+}
+@keyframes teaser-fade-in{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.teaser-screen{transition:none}.teaser-title-cursor{animation:none}}
+@media(prefers-reduced-motion:reduce){.shield-flight,.shield-flight::after{animation:none}.shield-flight{opacity:0}}
+
+/* Quiet, readable interface styling */
+.eyebrow,.video-tag,.video-instructions,.vertical-note,.scroll-cue{display:none!important}
+.chapter-progress{display:none}
+.topbar{background:#03070d}
+.brand,.brand small,.sound-state,.opening-sub,.enter-btn,.byline,footer,footer span,.audio-note,.beat-label,.endgame-beats b,.civil-part span,.return-title,.return-date,.social-unavailable{letter-spacing:normal}
+.opening h1,.scene-copy h2,.return-transition h2,.video-heading h2{letter-spacing:normal}
+.teaser-title,.typewriter-line,.return-transition .return-typewriter,.signature{font-family:'Oswald',sans-serif;letter-spacing:normal}
+.opening-sub,.video-instructions{ text-transform:none }
+.video-grain,.tribute-grain{display:none}
+.return-transition::before{background:#080b10}
+.opening-shade,.video-shade,.image-vignette,.teaser-video-shade{background:#05080e99!important}
+.endgame-after-backdrop{background-image:linear-gradient(#05080e99,#05080e99),url('/media/endcap.jpeg')!important}
+.tribute-backdrop{background-image:linear-gradient(#05080e99,#05080e99),url('/media/final.jpeg')!important}
+.sound-btn,.sound-floating,.brand-mark,.social-link{border-radius:0}
+.social-link{border:0;background:transparent}
+.video-cue,.serum-copy-block,.civil-part,.endgame-beats p{border-left:0;padding-left:0}
+.serum-copy-block,.civil-part,.endgame-beats{margin-top:24px}
+footer{border-top:0}
+
+/* Scroll-scrubbed video chapters */
+.video-scene{display:block;position:relative;width:100%;height:100vh;height:100dvh;min-height:0;overflow:hidden;padding:0;background:#03060b}
+.video-blur-bg{position:absolute;inset:-5%;z-index:0;width:110%;height:110%;filter:blur(28px) brightness(.62);transform:scale(1.04);opacity:.9;pointer-events:none}
+.video-scene .scene-video{position:absolute;inset:0;width:100vw;height:100vh;max-width:100%;max-height:100dvh;object-fit:contain;object-position:center center;margin:0;border:0;z-index:1}
+.video-scene .video-shade{z-index:2;background:linear-gradient(90deg,#03060bdc 0%,#03060b8c 43%,#03060b10 100%),linear-gradient(0deg,#03060bc9 0%,transparent 37%,#03060b50 100%)}
+.video-scene .video-grain{z-index:2}
+.video-heading{position:absolute;z-index:3;top:15vh;left:8vw;max-width:min(780px,78vw)}
+.video-heading .eyebrow{margin-bottom:16px}
+.video-heading h2{margin:0;color:#f5f7fb;font:800 clamp(44px,7vw,100px)/.86 'Oswald',sans-serif;letter-spacing:normal;color:var(--blue)}
+.video-story{position:absolute;z-index:3;left:8vw;bottom:17vh;width:min(620px,72vw);display:grid}
+.video-cue{grid-area:1/1;align-self:end;max-width:100%;padding-left:18px;border-left:1px solid #aed2f2;opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .35s ease,transform .35s ease,visibility .35s}
+.video-cue.is-active{opacity:1;visibility:visible;transform:translateY(0)}
+.video-cue>span{color:#b8d5f1;font:700 9px 'Inter',sans-serif;letter-spacing:.22em}
+.video-cue h3{margin:8px 0 7px;color:#fff;font:700 clamp(24px,3.6vw,46px)/1 'Oswald',sans-serif;letter-spacing:.08em}
+.video-cue p{max-width:580px;margin:0;color:#e3e9f1;font-size:clamp(13px,1.1vw,16px);line-height:1.75;text-shadow:0 2px 12px #000}
+.video-instructions{position:absolute;z-index:3;left:8vw;bottom:5vh;max-width:72vw;color:#c0cddd;font-size:8px;letter-spacing:.16em}
+.video-scene .video-tag{z-index:3;bottom:5vh}
+.video-scene .endgame-story{width:min(650px,72vw)}
+.video-scene .endgame-shade{background:linear-gradient(90deg,#03060be0 0%,#03060b94 45%,#03060b12 100%),linear-gradient(0deg,#03060bc9 0%,transparent 40%,#03060b45 100%)}
+.audio-controller{display:none}
+.signature,.return-transition .return-typewriter{font-family:'Oswald',sans-serif;letter-spacing:.11em}
+.opening-sub{max-width:440px;line-height:1.8;letter-spacing:.2em}
+.civil-part p{max-width:610px}
+@media(max-width:700px){
+  .video-scene{height:100vh;height:100dvh;min-height:100dvh}
+  .video-scene .scene-video{height:100vh;max-height:100dvh;object-position:center center}
+  .video-heading{top:15svh;left:7vw;max-width:87vw}
+  .video-heading h2{font-size:clamp(46px,13vw,76px)}
+  .video-story,.video-scene .endgame-story{left:7vw;bottom:16svh;width:86vw}
+  .video-cue{padding-left:13px}
+  .video-cue h3{font-size:clamp(25px,8vw,38px)}
+  .video-cue p{font-size:13px;line-height:1.65}
+  .video-instructions{left:7vw;bottom:5svh;max-width:78vw;font-size:7px;line-height:1.5}
+  .video-scene .video-tag{right:7vw;bottom:5svh;font-size:7px}
+}
+
+/* Final presentation overrides */
+*,*::before,*::after{letter-spacing:normal!important}
+*,*::before,*::after{text-transform:none!important}
+.eyebrow,.video-tag,.video-instructions,.vertical-note,.scroll-cue,.chapter-progress,.video-cue>span,.transition-stars,.return-rule{display:none!important}
+.opening-shade,.video-shade,.image-vignette,.teaser-video-shade,.video-scene .video-shade,.video-scene .endgame-shade,.return-video-shade{background:#05080e99!important}
+.topbar{background:#03070d}
+.endgame-after{background:#05080e}
+.endgame-after-backdrop{background:url('/media/endcap.jpeg') center/cover no-repeat!important}
+.tribute-backdrop{background:url('/media/final.jpeg') center/cover no-repeat!important}
+.doomsday-section{background:#05080e}
+.doomsday-bg{background-image:url('/media/Doomcap.jpeg')!important}
+.return-transition,.return-transition::before{background:#05080e}
+.video-blur-bg{display:none}
+.video-grain,.tribute-grain{display:none!important}
+.opening h1,.scene-copy h2,.return-transition h2,.video-heading h2{letter-spacing:normal;line-height:1.02}
+.sound-btn,.sound-floating,.brand-mark,.social-link{border-radius:0}
+.brand-mark,.sound-btn,.sound-floating,.social-link{border:0;background:transparent}
+.video-cue,.serum-copy-block,.civil-part,.endgame-beats p,.civil-statement{border:0;padding-left:0}
+footer{border:0}
+.opening-sub,.body-copy,.video-cue p,.tribute-text,.scene-copy p{line-height:1.7}
+.teaser-title,.typewriter-line,.return-transition .return-typewriter,.signature{font-family:'Oswald',sans-serif}
+.opening h1 em,.scene-copy h2 em,.return-transition h2 em,.video-heading h2 em{font-style:normal}

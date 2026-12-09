@@ -1,0 +1,9 @@
+{
+  "name": "captain-america-tribute",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {"dev": "vite --host 0.0.0.0 --open", "build": "vite build", "preview": "vite preview --host 0.0.0.0"},
+  "dependencies": {"@studio-freight/lenis": "^1.0.42", "gsap": "^3.14.2", "react": "^18.3.1", "react-dom": "^18.3.1"},
+  "devDependencies": {"@vitejs/plugin-react": "^4.3.4", "vite": "^6.0.7"}
+}
