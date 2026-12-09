@@ -7,7 +7,7 @@ import './style.css';
 
 gsap.registerPlugin(ScrollTrigger);
 
-const MEDIA = '/media/';
+const MEDIA = `${import.meta.env.BASE_URL}media/`;
 const LINKS = {
   instagram: 'https://www.instagram.com/hht__adhithya__18?gwpx=emR0and4ZXB3cWY0',
   linkedin: 'https://www.linkedin.com/in/adhithyavasan-r?utm_source=share_via&utm_content=profile&utm_medium=member_android',
